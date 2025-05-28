@@ -148,3 +148,81 @@ footer {
         font-size: 1.5rem;
     }
 }
+
+.slideshow-container {
+  position: relative;
+  max-width: 700px;
+  margin: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  background: #fff;
+  overflow: hidden;
+}
+
+.mySlides {
+  display: none;
+  text-align: center;
+}
+
+.mySlides img {
+  border-radius: 8px;
+  max-height: 400px;
+  object-fit: contain;
+}
+
+.numbertext {
+  color: #888;
+  font-size: 14px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.text {
+  color: #333;
+  font-size: 16px;
+  padding: 12px 0;
+}
+
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  padding: 12px;
+  margin-top: -22px;
+  color: #2980b9;
+  font-weight: bold;
+  font-size: 24px;
+  user-select: none;
+  border-radius: 0 3px 3px 0;
+  background: rgba(255,255,255,0.8);
+  transition: background 0.3s;
+}
+
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+.prev:hover, .next:hover {
+  background: rgba(41, 128, 185, 0.9);
+  color: white;
+}
+
+.dot {
+  cursor: pointer;
+  height: 14px;
+  width: 14px;
+  margin: 0 5px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.3s;
+}
+
+.active, .dot:hover {
+  background-color: #2980b9;
+}
+

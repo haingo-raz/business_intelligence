@@ -1,40 +1,85 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>COVID-19 Tracker</title>
-    <link rel="stylesheet" href="../styles/main.css">
+    <meta charset="UTF-8" />
+    <title>Sales Dataset Analysis</title>
+    <link rel="stylesheet" href="../styles/main.css" />
 </head>
 <body>
     <header>
         <a class="back-link" href="../index.html">&larr; Back to Projects</a>
-        <h1>COVID-19 Tracker</h1>
+        <h1>Sales Dataset Analysis</h1>
     </header>
     <main>
         <section class="project-section">
-            <h2>Description</h2>
+            <h2>Project Overview</h2>
             <p>
-                An interactive Tableau dashboard tracking COVID-19 cases, recoveries, and trends globally. Includes filtering by country and date.
+                Developed a comprehensive Tableau dashboard analyzing customer purchase behavior, sales trends, and profit mapping using a real sales dataset.  
+                Key visualizations include customer commute distance impact, sales by country and occupation, profit distribution, quarterly trends, and sales forecasting.
             </p>
         </section>
+
         <section class="project-section">
-            <h2>Download Tableau Workbook</h2>
-            <a class="download-btn" href="../downloads/project2.twbx" download>
-                &#128190; Download project2.twbx
-            </a>
-        </section>
-        <section class="project-section">
-            <h2>Summary of Solution</h2>
+            <h2>Downloads</h2>
             <ul>
-                <li>Visualized case trends over time and by region.</li>
-                <li>Enabled dynamic filtering for comparative analysis.</li>
+                <li><a class="download-btn" href="../downloads/Sales Database.xlsx" download>&#128190; Dataset (Excel)</a></li>
+                <li><a class="download-btn" href="../downloads/Sales_analysis.twbx" download>&#128190; Tableau Workbook</a></li>
             </ul>
         </section>
-        <section class="project-section">
-            <h2>Tableau Dashboard Preview</h2>
-            <div class="tableau-preview">
-                <img src="covid19_dashboard_example/1.png" alt="COVID-19 Dashboard Preview" />
+
+        <section class"project-section">
+            <h2>Workbook Previews</h2>
+            <div class="slideshow-container">
+
+            <div class="mySlides fade">
+                <div class="numbertext">1 / 4</div>
+                <img src="../previews/2.1.png" style="width:100%" alt="Preview 1">
+                <div class="text">Combined visualizations</div>
             </div>
+
+            <div class="mySlides fade">
+                <div class="numbertext">2 / 4</div>
+                <img src="../previews/2.2.png" style="width:100%" alt="Preview 2">
+                <div class="text">Quarter with the highest quantity of orders of all time</div>
+            </div>
+
+            <div class="mySlides fade">
+                <div class="numbertext">3 / 4</div>
+                <img src="../previews/2.3.png" style="width:100%" alt="Preview 3">
+                <div class="text">Countries' sales by English Customers within 2011 and 2013</div>
+            </div>
+
+            <div class="mySlides fade">
+                <div class="numbertext">4 / 4</div>
+                <img src="../previews/2.4.png" style="width:100%" alt="Preview 4">
+                <div class="text">Group of customers' Commute distance who has ordered more Quantity ProductsCountries' sales by English Customers within 2011 and 2013</div>
+            </div>
+
+                <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+                </div>
+
+                <br>
+
+                <div style="text-align:center">
+                <span class="dot" onclick="currentSlide(1)"></span> 
+                <span class="dot" onclick="currentSlide(2)"></span> 
+                <span class="dot" onclick="currentSlide(3)"></span> 
+                <span class="dot" onclick="currentSlide(4)"></span>
+            </div>
+
+        </section>
+
+        <section class="project-section">
+            <h2>Summary of Insights</h2>
+            <ul>
+                <li>Identified product ordering patterns by customer commute distance.</li>
+                <li>Analyzed sales performance by country and customer occupation.</li>
+                <li>Mapped profit distribution highlighting countries with lower profits.</li>
+                <li>Examined quarterly order trends and forecasted future sales.</li>
+                <li>Created an interactive dashboard consolidating all visualizations.</li>
+            </ul>
         </section>
     </main>
     <footer>
